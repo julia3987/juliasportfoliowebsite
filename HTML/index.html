@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Julia Shaheed | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+  <div id="particles-js"></div>
+
+  <header>
+    <nav>
+      <h1 class="glowing-text">Julia Shaheed</h1>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills & Certifications</a></li>
+        <li><a href="#experience">Work Experience</a></li>
+        <li><a href="#projects">Personal Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero">
+    <img src="images/julia2.jpg" alt="Julia Shaheed" class="profile-pic">
+    <h2 id="typing-text"></h2>
+    <div class="buttons">
+      <a href="Resume%2010_2025.pdf" target="_blank" class="btn">Download Resume</a>
+      <a href="https://www.linkedin.com/in/julia-shaheed/" target="_blank" class="btn">LinkedIn</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="card">
+    <h2>About Me</h2>
+    <p>
+      I am a Computer Science student at the University of South Florida with a strong interest in software engineering, AI, and full-stack development. I have experience analyzing data, optimizing workflows, and developing projects that merge technical skills with creative problem-solving. Through past experiences, including a coding internship at NJIT and ongoing meetings with industry professionals, I have deepened my understanding of software development and gained insights into career growth in tech. My projects range from web development to game design, demonstrating my adaptability and eagerness to explore new technologies. I am seeking opportunities to apply my skills in real-world settings, particularly through internships in software engineering. My goal is to contribute to innovative solutions while continuously learning and growing in the field.
+    </p>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="card">
+    <h2>Education</h2>
+
+    <div class="edu-item">
+      <div class="edu-header">
+        <h3>University of South Florida — Bachelor in Computer Science</h3>
+        <span class="edu-meta">Tampa, FL • Expected 04/2027</span>
+      </div>
+
+      <ul class="edu-bullets">
+        <li><strong>Teacher’s Assistant</strong>, Foundations of Engineering Lab (EGN 3000L) — Tampa, FL • 08/2025 – Present</li>
+        <li>Support 100+ students in mastering engineering concepts through grading, feedback, and one-on-one guidance.</li>
+        <li>Strengthen student comprehension through clarifying technical concepts and demonstrating problem-solving techniques.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="card">
+    <h2>Skills & Certifications</h2>
+
+    <div class="skills-grid">
+      <div class="skills-block">
+        <h3>Languages</h3>
+        <ul class="skills-list tight">
+          <li>Python</li><li>Java</li><li>JavaScript</li><li>HTML/CSS</li><li>C++</li>
+        </ul>
+      </div>
+
+      <div class="skills-block">
+        <h3>Frameworks</h3>
+        <ul class="skills-list tight">
+          <li>React.js</li><li>Node.js</li><li>Arduino IDE</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="certs">
+      <h3>Certifications</h3>
+      <ul class="skills-list cert-list">
+        <li>
+          <strong>Girls Who Code Immersion Program (SIP)</strong> — Virtual • 08/2022
+          <div class="cert-sub">Completed intensive coursework in HTML, CSS, JavaScript, and Python; developed 5+ projects in web development, game design, and AI.</div>
+        </li>
+        <li>
+          <strong>ID Tech, Princeton University — Python For Machine Learning</strong> — Princeton, NJ • 08/2022
+          <div class="cert-sub">Applied Python to build and test ML models across multiple platforms; gained hands-on experience with data-driven applications.</div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Work Experience -->
+  <section id="experience" class="card">
+    <h2>Work Experience</h2>
+
+    <div class="experience-item">
+      <h3>Data Engineer — University of South Florida</h3>
+      <p class="exp-meta">Tampa, FL • 10/2025 – Present</p>
+      <ul class="exp-bullets">
+        <li>Developed and deployed a publicly hosted interactive hydrology dashboard visualizing 10+ river basin monitoring stations and integrating environmental variables using JavaScript, HTML/CSS, and GeoJSON.</li>
+        <li>Implemented a river flow forecasting module analyzing daily time-series data across decades, enabling users to explore projected wet/dry season trends and improving research accessibility through dynamic, interactive visualizations.</li>
+      </ul>
+
+      <div class="exp-links">
+        <a class="btn btn-small" href="https://ce-water.netlify.app/" target="_blank">View Live Dashboard</a>
+      </div>
+    </div>
+
+    <div class="experience-item">
+      <h3>Software Intern — New Jersey Institute of Technology (NJIT)</h3>
+      <p class="exp-meta">Virtual • 06/2023 – 08/2023</p>
+      <ul class="exp-bullets">
+        <li>Analyzed 5,000+ data points from epidemiological studies, improving data accuracy by 75% through debugging and optimization in Python.</li>
+        <li>Automated 80% of data processing tasks, cutting manual workload by 60% and accelerating analysis turnaround time by 40%.</li>
+        <li>Presented final research results to faculty, demonstrating strong communication, data analysis, and programming skills.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Personal Projects -->
+  <section id="projects">
+    <h2>Personal Projects</h2>
+
+    <div class="projects-grid">
+
+      <!-- CE Project (shows first) -->
+      <div class="project-card" data-tilt>
+        <div class="project-icon">🌊</div>
+        <div class="project-content">
+          <h3>Hydrology Data Dashboard (Civil & Environmental Engineering)</h3>
+          <p>
+            Developing an interactive hydrology dashboard to visualize river basin data using JavaScript, HTML/CSS,
+            and geospatial data (GeoJSON). Integrating environmental datasets (elevation, precipitation, evaporation,
+            seasonal trends) into dynamic, user-friendly visualizations with interactive maps and charts for daily and
+            seasonal water flow exploration.
+          </p>
+          <a href="https://ce-water.netlify.app/" target="_blank" class="btn">View Project</a>
+        </div>
+      </div>
+
+      <!-- CuttleBot -->
+      <div class="project-card" data-tilt>
+        <img src="images/finalcuttlefish.jpg" alt="CuttleBot Robot" class="project-img" />
+        <div class="project-content">
+          <h3>CuttleBot — Arduino-Based Ocean Awareness Robot</h3>
+          <p>
+            Designed and built a recyclable cuttlefish-inspired robot using Arduino, IR, and ultrasonic sensors to
+            navigate and detect obstacles. Coded in C++ to make the robot search for “food” objects and ensured the
+            design was safe and engaging for kids.
+          </p>
+          <a href="#" class="btn" data-open="cuttlebot-modal">View Details</a>
+        </div>
+      </div>
+
+
+      <!-- Portfolio Website -->
+      <div class="project-card" data-tilt>
+        <div class="project-icon">🖥️</div>
+        <div class="project-content">
+          <h3>Personal Portfolio Website (HTML, CSS, JavaScript)</h3>
+          <p>
+            Developed and deployed a responsive portfolio website using HTML, CSS, and JavaScript to highlight projects, skills,
+            and experience. Integrated external resources including a LinkedIn profile link and downloadable PDF resume for
+            professional accessibility.
+          </p>
+          <a href="#hero" class="btn">See Live</a>
+        </div>
+      </div>
+
+      <!-- Watershed Sustainability Lab -->
+      <div class="project-card" data-tilt>
+        <div class="project-icon">🌎</div>
+        <div class="project-content">
+          <h3>Watershed Sustainability Lab Website</h3>
+          <p>
+            Contributed to a public-facing research website focused on watershed sustainability. Helped improve layout, structure,
+            and usability to make environmental research content easier to explore.
+          </p>
+          <a href="https://www.watershedsustainability.org/" target="_blank" class="btn">View Project</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CuttleBot Modal -->
+  <div id="cuttlebot-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="cuttlebot-title">
+    <div class="modal-content" role="document">
+      <button class="modal-close" aria-label="Close">×</button>
+
+      <img src="images/finalcuttlefish.jpg" alt="CuttleBot close-up" />
+      <img src="images/cuttlefishwiring.PNG" alt="CuttleBot wiring" class="extra-img" />
+
+      <video class="project-video" controls playsinline preload="metadata" poster="images/finalcuttlefish.jpg">
+        <source src="images/cuttlefish.mp4" type="video/mp4" />
+        Your browser does not support HTML5 video.
+      </video>
+
+      <h3 id="cuttlebot-title">CuttleBot — Details</h3>
+      <ul class="modal-list">
+        <li>Arduino + IR/Ultrasonic sensors for obstacle detection</li>
+        <li>C++ behavior logic to search for “food” objects</li>
+        <li>Designed for STEM outreach and kid safety</li>
+      </ul>
+
+      <div class="modal-actions">
+        <button class="btn modal-close-btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <section id="contact" class="card">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:juliashaheed@gmail.com">juliashaheed@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/julia-shaheed/" target="_blank">https://www.linkedin.com/in/julia-shaheed/</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Julia Shaheed. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    particlesJS("particles-js",{particles:{number:{value:80},size:{value:3},move:{speed:2},line_linked:{enable:true,opacity:0.2}}});
+
+    document.addEventListener("DOMContentLoaded",()=>{
+      const t="Software Engineer / Full-Stack Developer";
+      let i=0;
+      (function e(){
+        if(i<t.length){
+          document.getElementById("typing-text").textContent+=t.charAt(i);
+          i++;
+          setTimeout(e,50);
+        }
+      })();
+    });
+
+    document.querySelectorAll(".project-card[data-tilt]").forEach(c=>{
+      c.addEventListener("mousemove",e=>{
+        const r=c.getBoundingClientRect(),
+              x=e.clientX-r.left,
+              y=e.clientY-r.top,
+              rx=((y/r.height)-.5)*-6,
+              ry=((x/r.width)-.5)*6;
+        c.style.transform=`perspective(800px) rotateX(${rx}deg) rotateY(${ry}deg)`;
+      });
+      c.addEventListener("mouseleave",()=>c.style.transform="");
+    });
+
+    const modal=document.getElementById("cuttlebot-modal");
+    const openBtns=document.querySelectorAll('[data-open="cuttlebot-modal"]');
+    const closeEls=[modal.querySelector(".modal-close"),modal.querySelector(".modal-close-btn")];
+
+    function openModal(){
+      modal.classList.add("open");
+      document.body.classList.add("modal-open");
+      const vid = modal.querySelector(".project-video");
+      if (vid) { try { vid.load(); } catch(e) {} }
+    }
+    function closeModal(){
+      modal.classList.remove("open");
+      document.body.classList.remove("modal-open");
+      const vid=modal.querySelector(".project-video");
+      if(vid && !vid.paused){vid.pause();}
+    }
+
+    openBtns.forEach(b=>b.addEventListener("click",(e)=>{e.preventDefault();openModal();}));
+    closeEls.forEach(el=>el.addEventListener("click",closeModal));
+    modal.addEventListener("click",e=>{if(e.target===modal)closeModal();});
+    document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal();});
+  </script>
+</body>
+</html>
